@@ -1,5 +1,5 @@
 - Hardware description
-  - [Robin E3P Wiring Pinout and Size](Robin_E3P)
+  - [Wiring Pinout and Size](Robin_E3P)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
   - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
