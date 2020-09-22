@@ -59,13 +59,13 @@ MKS TMC2208 and MKS TMC2225 are used in exactly the same way. The only differenc
     Testing E connection... OK
     ```
 
-  - MKS TS35 screen check it
+  - MKS TS35-E3 screen check it
     - **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings**
 
   - **Note: You must use DC12-24V power supply, not just USB power supply. Otherwise, TMC will report an error**
 
-## Change parameter and save
-- By MKS TS35
+# Change parameter and save
+- By MKS TS35-E3
   - Change and save parameter: **Settings** -> **Config** -> **Motor settings** -> **TMC Current settings** or **TMC Step mode settings**
 
 - By LCD12864
