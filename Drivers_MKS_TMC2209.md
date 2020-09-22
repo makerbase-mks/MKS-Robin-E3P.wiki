@@ -86,7 +86,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo)
     - Jumper cap set **uart mode**
     - Jumper cap set "**Drive IC Power:3.3V**"
-    - Jumper cap set "**X-**"
+    - Jumper cap set "**X**"
 
 - Sensorless-homing firmware set
     - First you need finish uart mode firmware setting,after that, you need set:1.Change CHOPPER_TIMING CHOPPER 2.Enable Sensorless_homing 3.Change X_STALL_SENSITIVITY
