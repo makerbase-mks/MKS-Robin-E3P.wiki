@@ -14,7 +14,10 @@ After install VScode, you should download the Marlin source code. There are thre
 - IF you download the version from MKS path
   - You needn change it
     - Platformio.ini file: Set default_envs = mks_robin_e3p
-    - Configuration.h file: Set #define MOTHERBOARD BOARD_MKS_ROBIN_E3P
+    - Configuration.h file: 
+      - Set #define SERIAL_PORT -1
+      - Enable and set #define SERIAL_PORT_2 3  //for USB connect
+      - Set #define MOTHERBOARD BOARD_MKS_ROBIN_E3P
 
 - You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html)
 
