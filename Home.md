@@ -5,7 +5,7 @@ MKS Robin E3P + MKS TS35-E3 for Creality Ender 3 CR-10 machine, can be intalled 
 
 # Contents
 - Hardware description
-  - [Robin E3P Wiring Pinout and Size](Robin_E3P)
+  - [Wiring Pinout and Size](Robin_E3P)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
   - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
