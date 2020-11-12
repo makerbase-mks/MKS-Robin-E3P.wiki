@@ -8,7 +8,7 @@
 - The material detection module MKS FES uses the level transition detection method. When with material in, the detection level signal should be high, and when no material, the material port level signal goes low. When the system detects a determined transition from high to low level, it will regard it as the material exhausted, then the board executes the pause command operation, and after the replacement of the material, it will continue to print.
 
 # Wiring:
-- Connect to “MT_DET1” on MKS Robin Nano V2 motherboard;
+- Connect to “MT_DET” on MKS Robin E3P motherboard;
 
 # Firmware setting
 - In configuration.h
