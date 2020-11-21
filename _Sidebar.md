@@ -10,6 +10,7 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
+  - [MKS TFT WIFI](Use MKS_TFT_WIFI on Robin E3P)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
 - FAQ
