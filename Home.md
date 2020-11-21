@@ -16,6 +16,7 @@ MKS Robin E3P + MKS TS35-E3 for Creality Ender 3 CR-10 machine, can be intalled 
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
+  - [MKS TFT WIFI](Use-MKS_TFT_WIFI-on-Robin-E3P)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
 - FAQ
